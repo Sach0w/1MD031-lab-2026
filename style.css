@@ -1,0 +1,73 @@
+section {
+    margin: 20px;
+    padding: 10px;
+    border: 2px dashed black;
+}
+
+.wrapper {
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr; /* Skapar två kolumner med lika stor bredd */
+}
+
+.wrapper div {
+    padding: 15px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14pt;
+}
+
+/* 3. Skapar en klass för att göra utvald allergi-info fetstilt */
+.allergy {
+    font-weight: bold;
+}
+
+/* Styling för headern */
+#huvud-header {
+    margin: 0 20px;
+    overflow: hidden;
+    position: relative;
+    height: 300px; /* Justera höjden efter behov */
+}
+
+#huvud-header img {
+    Opacity: 0.6;
+    width: 100%;
+    height: auto;
+}
+
+#huvud-header h1 {
+    position: absolute; /* Gör att texten flyter fritt ovanpå bilden */
+    top: 50px; /* Flyttar ner texten en bit från bildens övre kant */
+    left: 50px; /* Flyttar in texten en bit från bildens vänstra kant */
+}
+
+/* ----------------------------------------------------
+   (Färg och Muspekare)
+   ---------------------------------------------------- */
+
+/* Ger knapparna (ex. "Place my order!") en liten marginal för säkerhets skull */
+button {
+    margin-top: 20px;
+}
+
+/* Ändrar muspekaren när man håller den över en knapp (Sida 21 i guiden) */
+button:hover {
+    cursor: pointer; /* Detta ändrar pilen till en klickande hand */
+    background-color: lightgrey; /* (Valfritt) Knappen byter färg så man ser att den går att klicka på */
+}
+
+/* Sätter mörk bakgrund och vit text på burger-sektionen (Sida 17 i guiden) */
+#burger-section {
+    background-color: black;
+    color: white;
+}
+
+/* Låter beställningssektionen ha kvar vit bakgrund, men vi styr textfärgen tydligt */
+#order-section {
+    background-color: white;
+    color: black;
+}
+

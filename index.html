@@ -1,1 +1,150 @@
-Hello world
+<!DOCTYPE HTML>
+<html lang="en">
+   <head>
+       <!-- Sidans titel som visas i webbläsarens flik -->
+       <title>BurgerHeaven Online</title>
+       <meta charset="utf-8"/>
+       
+        <!-- Denna länk kopplar din HTML till din nya CSS-fil -->
+       <link rel="stylesheet" type="text/css" href="style.css">
+   </head>
+   <body>
+        <!-- Header (sidhuvud): Innehåller huvudrubriken för sidan -->
+        <header id="huvud-header">
+            <h1>Welcome to BurgerHeaven Online</h1>
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1000" alt="Restaurangbakgrund">
+        </header>
+
+        <!-- Main (huvudinnehåll): Omger allt huvudinnehåll, separerat i sektioner -->
+        <main>
+            <!-- Section 1: Hamburgar-menyn -->
+            <section id="burger-section">
+                <h2>Select burger</h2>
+                <p>This is where you execute burger selection</p>
+                
+                <!-- Div fungerar som en container (block-element) för varje burgare. 
+                     style="display: inline-block" läggs till för att de ska radas upp 
+                     horisontellt bredvid varandra istället för staplade under varandra. -->
+
+            <div class ="wrapper">
+
+                <div>
+                    <h3>Naahaz Gitt burgare</h3>
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=300" alt="The Fire Burger" style="width: 250px;">
+                <ul>
+                    <li>Beef patty</li>
+                    <li>Cheddar cheese (contains <span class="allergy">lactose</span>)</li>
+                    <li>Lettuce</li>
+                    <li>Tomato</li>
+                    <li>Onion</li>
+                    <li>Brioche bun (contains <span class="allergy">gluten</span>)</li>
+                </ul>   
+                </div>
+                
+                <div>
+                    <h3>Fried Turkey Burger</h3>
+                    <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?q=80&w=300" alt="Fried Turkey Burger" style="width: 250px;">
+                    <ul>
+                    <li>Beef patty</li>
+                    <li>Cheddar cheese (contains <span class="allergy">lactose</span>)</li>
+                    <li>Lettuce</li>
+                    <li>Tomato</li>
+                    <li>Onion</li>
+                    <li>Brioche bun (contains <span class="allergy">gluten</span>)</li>
+                </ul>
+                </div>
+
+                <div>
+                    <h3>A Double w/ Cheese</h3>
+                    <img src="https://images.unsplash.com/photo-1586816001966-79b736744398?q=80&w=300" alt="A Double w/ Cheese" style="width: 250px;">
+                    <ul>
+                    <li>Beef patty</li>
+                    <li>Cheddar cheese (contains <span class="allergy">lactose</span>)</li>
+                    <li>Lettuce</li>
+                    <li>Tomato</li>
+                    <li>Onion</li>
+                    <li>Brioche bun (contains <span class="allergy">gluten</span>)</li>
+                </ul>
+                </div>
+
+            </div>
+        </section>
+            
+            <hr> <!-- En avdelande linje -->
+
+            <!-- Section 2: Kundinformation -->
+<section id = "order-section">
+    <h2>Customer information</h2>
+    <p>This is where you provide necessary information</p>
+    
+    <h3>Delivery information:</h3>
+
+
+    <!-- Formuläret börjar här -->
+    <form>
+        
+        <p>
+            <label for="fullname">Full name</label><br>
+            <input type="text" id="fullname" name="fn" placeholder="First- and Last name" required="required">
+        </p>
+        
+        <p>
+            <label for="email">E-mail</label><br>
+            <input type="email" id="email" name="em" placeholder="E-mail address" required="required">
+        </p>
+        
+        <p>
+            <label for="street">Street</label><br>
+            <input type="text" id="street" name="st" placeholder="Street name" required="required">
+        </p>
+        
+        <p>
+            <label for="house">House</label><br>
+            <!-- type="number" uppfyller kravet att bara siffror får matas in -->
+            <input type="number" id="house" name="hn" placeholder="House number" required="required">
+        </p>
+                <!-- Rullgardinsmeny för betalning -->
+        <p>
+            <label for="payment">Payment options</label><br>
+            <select id="payment" name="payment">
+                <!-- "Credit card" är förvalt tack vare selected="selected" -->
+                <option selected="selected" value="creditcard">Credit card</option>
+                <option value="swish">Swish</option>
+                <option value="paypal">PayPal</option>
+                <option value="invoice">Invoice</option>
+            </select>
+        </p>
+
+                  <!-- Radio knappar -->
+        <p>
+            <label>Gender:</label><br>
+
+            <input type="radio" id="female" name="gender" value="female" required="required">
+            <label for="female">Female</label><br>
+    
+            <input type="radio" id="male" name="gender" value="male" required="required">
+            <label for="male">Male</label><br>
+       
+            <input type="radio" id="undisclosed" name="gender" value="undisclosed" required="required" checked="checked">
+            <label for="undisclosed">Undisclosed</label><br>
+        </p>
+
+         <!-- Skapar knappen -->
+    <button type = "submit">Place my order!</button>
+    
+
+    </form>
+
+</section>
+
+        </main>
+        
+        <hr> <!-- En avdelande linje -->
+
+        <!-- Footer (sidfot): För copyright och liknande -->
+        <footer>
+            <p>&copy; 2018 Hypothetical Burgers Inc.</p>
+        </footer>
+   </body>
+
+</html>
